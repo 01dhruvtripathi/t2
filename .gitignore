@@ -1,0 +1,25 @@
+# secrets
+.env
+backend/.env
+*.env.local
+
+# python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+backend/storage/
+
+# node / next
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.turbo/
+npm-debug.log*
+
+# generated artifacts
+storage/
+*.log
+.DS_Store
+Thumbs.db
